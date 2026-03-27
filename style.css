@@ -1,0 +1,202 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+.back{
+    background-image: linear-gradient(rgba(0,0,0,0.5)), 
+                    url("Images/cover.jpg");
+    width:100%;
+    height:105vh  ;
+    background-size: cover;
+}
+/* start navbar  */
+.logo{
+    display:inline-block;
+    color: white;
+}
+.nav-links{
+    list-style: none;
+    float: right;
+}
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+    
+}
+.nav-links li{
+    display: inline-block;
+    margin-left: 20px;
+}
+.navbar{
+ background-color:rgb(56, 53, 53 ,0.6);
+  
+  position: fixed;
+ padding: 20px;
+ top: 0;
+ left: 0;
+ width: 100%;
+ height: 60px;
+ 
+}
+.nav-links a:hover{
+    color: rgb(160, 105, 105);
+}
+
+/*  end navbar  */
+
+
+
+/*  start hero section  */
+.hero{
+    text-align: center;
+    padding-top: 250px;
+    color: white;
+}
+.hero h1{
+    margin-bottom: 25px;
+    font-size: 55px;
+}
+.hero h5{
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+.hero p{
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+.hero a{
+    text-decoration: none;
+     color: white;
+}
+.hero button{
+ border: none;
+ padding: 10px 20px;
+ border-radius: 5px;
+ background-color:   rgb(141, 197, 250);
+ 
+}
+.hero button:hover{
+    cursor: pointer;
+    background-color: rgb(192, 184, 173);
+}
+/* end hero section */
+/* start popular section */
+.destinations{
+    text-align: center;
+    padding: 30px;
+}
+.card{
+  width: 270px; 
+  height: 380px; 
+  padding: 20px;
+  margin: 20px;
+  border: 1px solid rgb(214, 211, 211) ;
+  border-radius: 10px;
+  box-shadow: 0 3px 5px black;
+  display:inline-block;
+  vertical-align: top;
+}
+.card h3{
+    padding: 10px;
+}
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+ 
+/* end popular section */
+
+ /*  start services section*/
+.service{
+text-align: center;
+padding: 20px;
+ 
+background-color:rgb(225, 228, 228);
+}
+ 
+ .service .cards{
+    display: inline-block;
+    margin: 20px;
+ }
+.service h3{
+  margin-bottom: 10px;
+   
+}
+.Images{
+    text-align: center;
+    padding: 30px;
+}
+.Images img{
+    margin-left: 30px;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+.Images h2{
+  font-size: 20px;   
+}
+/*  end services section*/
+
+
+/*start form section*/
+
+#form-box{
+  text-align: center;  
+  padding:60px;
+}
+.newsletter{
+  width:350px;
+  margin:auto;
+  padding:30px;
+  border-radius:8px; 
+  background:#333; 
+}
+.newsletter h2{
+  color:white;
+  margin-bottom:20px;
+}
+.newsletter input{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border:none;
+  border-radius:5px;
+}
+.newsletter button{
+  margin-top:15px;
+  padding:10px 25px;
+  background:blue;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+.newsletter button:hover{
+  background:darkblue;
+}
+
+
+/*end form section*/
+
+/* start footer*/
+
+#footer{
+    text-align: center;
+    background-color:#333 ;
+    color: white;
+}
+#footer p{
+     padding: 20px;
+}
+/* end footer*/
+
+
